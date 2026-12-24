@@ -1,5 +1,5 @@
 <!-- Header: pastel pink to lavender wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffd6e7,50:f3c6e8,100:d9c2f0&height=230&section=header&text=Yuna%20🌸&fontSize=78&fontColor=6b4c7a&animation=fadeIn&desc=Full%20Stack%20Developer%20%E3%83%BB%20Motion%20Designer&descSize=20&descAlignY=68" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:ffd6e7,50:f3c6e8,100:d9c2f0&height=200&section=header&text=Yuna%20🌸&fontSize=78&fontColor=6b4c7a&fontAlignY=40&desc=Full%20Stack%20Developer%20%E3%83%BB%20Motion%20Designer&descSize=20&descAlignY=68" width="100%"/>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=24&pause=1200&color=C08AD6&center=true&vCenter=true&width=640&lines=Full+Stack+Developer+%E2%9C%BF;Motion+Designer+%E2%9C%BF;Building+effects+%26+templates+for+DaVinci+Resolve" alt="Typing intro"/>
@@ -61,8 +61,7 @@ const yuna = {
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=yyuncham&show_icons=true&hide_border=true&bg_color=fff5fa&title_color=b07cc6&text_color=6b4c7a&icon_color=f29cc2"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yyuncham&layout=compact&hide_border=true&bg_color=fff5fa&title_color=b07cc6&text_color=6b4c7a"/>
 </p>
 
 <!-- Footer wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:d9c2f0,50:f3c6e8,100:ffd6e7&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:d9c2f0,50:f3c6e8,100:ffd6e7&height=60&section=footer" width="100%"/>
