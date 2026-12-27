@@ -39,6 +39,18 @@ const yuna = {
 
 <p align="center">・゜゜・。。・゜゜🌸 ・゜゜・。。・゜゜</p>
 
+## 🎐 統計 · GitHub Stats
+
+<p align="center">
+  <img src="assets/contributions.svg" width="100%" alt="Contributions in the last year"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=yyuncham&hide_border=true&background=FFF5FA&stroke=F3C6E8&ring=F29CC2&fire=F29CC2&currStreakNum=6B4C7A&sideNums=6B4C7A&currStreakLabel=B07CC6&sideLabels=B07CC6&dates=9A86A8" width="70%" alt="Contribution streak"/>
+</p>
+
+<p align="center">・゜゜・。。・゜゜🌸 ・゜゜・。。・゜゜</p>
+
 ## 🍡 道具 · Tech Stack
 
 <p align="center"><b>Code</b></p>
@@ -56,12 +68,6 @@ const yuna = {
 </p>
 
 <p align="center">・゜゜・。。・゜゜🌸 ・゜゜・。。・゜゜</p>
-
-## 🎐 統計 · GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yyuncham&show_icons=true&hide_border=true&bg_color=fff5fa&title_color=b07cc6&text_color=6b4c7a&icon_color=f29cc2"/>
-</p>
 
 <!-- Footer wave -->
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:d9c2f0,50:f3c6e8,100:ffd6e7&height=60&section=footer" width="100%"/>
