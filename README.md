@@ -64,7 +64,7 @@ const yuna = {
   <img src="https://img.shields.io/badge/Fusion-d9c2f0?style=for-the-badge&logo=blackmagicdesign&logoColor=6b4c7a"/>
 </p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ae,ps,figma,blender&theme=light"/>
+  <img src="https://skillicons.dev/icons?i=ps,figma&theme=light"/>
 </p>
 
 <p align="center">・゜゜・。。・゜゜🌸 ・゜゜・。。・゜゜</p>
