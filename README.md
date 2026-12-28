@@ -46,7 +46,7 @@ const yuna = {
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=yyuncham&hide_border=true&background=FFF5FA&stroke=F3C6E8&ring=F29CC2&fire=F29CC2&currStreakNum=6B4C7A&sideNums=6B4C7A&currStreakLabel=B07CC6&sideLabels=B07CC6&dates=9A86A8" width="70%" alt="Contribution streak"/>
+  <img src="https://streak-stats.demolab.com?user=yyuncham&hide_border=true&background=FFF5FA&stroke=F3C6E8&ring=F29CC2&fire=F29CC2&currStreakNum=6B4C7A&sideNums=6B4C7A&currStreakLabel=B07CC6&sideLabels=B07CC6&dates=9A86A8&v=20261228" width="70%" alt="Contribution streak"/>
 </p>
 
 <p align="center">・゜゜・。。・゜゜🌸 ・゜゜・。。・゜゜</p>
