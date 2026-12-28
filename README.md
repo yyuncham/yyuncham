@@ -2,7 +2,7 @@
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:ffd6e7,50:f3c6e8,100:d9c2f0&height=200&section=header&text=Yuna%20🌸&fontSize=78&fontColor=6b4c7a&fontAlignY=40&desc=Full%20Stack%20Developer%20%C2%B7%20Motion%20Designer&descSize=20&descAlignY=68" width="100%"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=24&pause=1200&color=C08AD6&center=true&vCenter=true&width=640&lines=Full+Stack+Developer+%E2%9C%BF;Motion+Designer+%E2%9C%BF;Building+effects+%26+templates+for+DaVinci+Resolve" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=24&pause=1200&color=C08AD6&center=true&vCenter=true&width=640&lines=Full+Stack+Developer+%E2%9C%BF;Motion+Designer+%E2%9C%BF;Building+presets+%26+plugins+for+DaVinci+Resolve" alt="Typing intro"/>
 </p>
 
 <p align="center">
@@ -20,11 +20,11 @@
 ## 🌸 About Me
 
 Hey, I'm **Unita Rai**.
-I build effects and templates for **DaVinci Resolve**, and I write the code behind them too.
+I build presets and plugins for **DaVinci Resolve**, and I write the code behind them too.
 
 - 🎬 Designing motion graphics, light leaks and transitions
 - 🧩 Building Fusion macros and effect packs for DaVinci Resolve
-- 💻 Writing full-stack web apps and the tools that power my templates
+- 💻 Writing full-stack web apps and the tools that power my presets and plugins
 - 💬 Ask me about **DaVinci Resolve, Fusion, Motion Design, Full-Stack Dev**
 
 ```js
@@ -32,7 +32,7 @@ const yuna = {
   name: "Unita Rai",
   aka: "Yuna",
   role: ["Full Stack Developer", "Motion Designer"],
-  builds: "Effects and templates for DaVinci Resolve",
+  builds: "Presets and plugins for DaVinci Resolve",
   vibe: "🌸 soft colours, clean code, smooth motion",
 };
 ```
