@@ -19,10 +19,10 @@
 
 ## 🌸 About Me
 
-Hey, I'm **Unita Rai**.
-I build presets and plugins for **DaVinci Resolve**, and I write the code behind them too.
+Hey, I'm **Unita Rai**. I'm always learning to code and picking up new languages.
+I also build presets and plugins for **DaVinci Resolve** by writing the scripts behind them.
 
-- 🎬 Designing motion graphics, light leaks and transitions
+- 🎬 Designing motion graphics, text animations and transition packs
 - 🧩 Building Fusion macros and effect packs for DaVinci Resolve
 - 💻 Writing full-stack web apps and the tools that power my presets and plugins
 - 💬 Ask me about **DaVinci Resolve, Fusion, Motion Design, Full-Stack Dev**
