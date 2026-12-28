@@ -19,7 +19,7 @@
 
 ## 🌸 About Me
 
-Hey, I'm **Unita Rai**, but everyone calls me **Yuna**.
+Hey, I'm **Unita Rai**.
 I build effects and templates for **DaVinci Resolve**, and I write the code behind them too.
 
 - 🎬 Designing motion graphics, light leaks and transitions
