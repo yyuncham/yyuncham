@@ -1,5 +1,5 @@
 <!-- Header: pastel pink to lavender wave -->
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:ffd6e7,50:f3c6e8,100:d9c2f0&height=200&section=header&text=Yuna%20🌸&fontSize=78&fontColor=6b4c7a&fontAlignY=40&desc=Full%20Stack%20Developer%20%E3%83%BB%20Motion%20Designer&descSize=20&descAlignY=68" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:ffd6e7,50:f3c6e8,100:d9c2f0&height=200&section=header&text=Yuna%20🌸&fontSize=78&fontColor=6b4c7a&fontAlignY=40&desc=Full%20Stack%20Developer%20%C2%B7%20Motion%20Designer&descSize=20&descAlignY=68" width="100%"/>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=24&pause=1200&color=C08AD6&center=true&vCenter=true&width=640&lines=Full+Stack+Developer+%E2%9C%BF;Motion+Designer+%E2%9C%BF;Building+effects+%26+templates+for+DaVinci+Resolve" alt="Typing intro"/>
@@ -15,9 +15,9 @@
   <a href="https://www.linkedin.com/in/unita-rai-b987b2307/"><img src="https://img.shields.io/badge/LinkedIn-c9a7eb?style=for-the-badge&logo=linkedin&logoColor=6b4c7a"/></a>
 </p>
 
-<p align="center">・゜゜・。。・゜゜🌸 ・゜゜・。。・゜゜</p>
+<p align="center">· · · 🌸 · · ·</p>
 
-## 🌸 自己紹介 · About Me
+## 🌸 About Me
 
 Hey, I'm **Unita Rai**, but everyone calls me **Yuna**.
 I build effects and templates for **DaVinci Resolve**, and I write the code behind them too.
@@ -37,9 +37,9 @@ const yuna = {
 };
 ```
 
-<p align="center">・゜゜・。。・゜゜🌸 ・゜゜・。。・゜゜</p>
+<p align="center">· · · 🌸 · · ·</p>
 
-## 🎐 統計 · GitHub Stats
+## 🎐 GitHub Stats
 
 <p align="center">
   <img src="assets/contributions.svg" width="100%" alt="Contributions in the last year"/>
@@ -49,9 +49,9 @@ const yuna = {
   <img src="https://streak-stats.demolab.com?user=yyuncham&hide_border=true&background=FFF5FA&stroke=F3C6E8&ring=F29CC2&fire=F29CC2&currStreakNum=6B4C7A&sideNums=6B4C7A&currStreakLabel=B07CC6&sideLabels=B07CC6&dates=9A86A8&v=20261228" width="70%" alt="Contribution streak"/>
 </p>
 
-<p align="center">・゜゜・。。・゜゜🌸 ・゜゜・。。・゜゜</p>
+<p align="center">· · · 🌸 · · ·</p>
 
-## 🍡 道具 · Tech Stack
+## 🍡 Tech Stack
 
 <p align="center"><b>Code</b></p>
 <p align="center">
@@ -67,7 +67,7 @@ const yuna = {
   <img src="https://skillicons.dev/icons?i=ps,figma&theme=light"/>
 </p>
 
-<p align="center">・゜゜・。。・゜゜🌸 ・゜゜・。。・゜゜</p>
+<p align="center">· · · 🌸 · · ·</p>
 
 <!-- Footer wave -->
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:d9c2f0,50:f3c6e8,100:ffd6e7&height=60&section=footer" width="100%"/>
